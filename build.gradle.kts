@@ -12,7 +12,7 @@ plugins {
 }
 
 group = "org.veo"
-version = "0.81.0"
+version = "0.82.0-SNAPSHOT"
 
 java {
     toolchain {
