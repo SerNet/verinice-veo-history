@@ -28,7 +28,6 @@ dependencies {
     implementation(platform(org.springframework.boot.gradle.plugin.SpringBootPlugin.BOM_COORDINATES))
 
     // security overrides
-    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.0"))
     implementation(platform("tools.jackson:jackson-bom:3.3.0"))
     constraints {
         implementation("com.rabbitmq:amqp-client:5.38.0")
